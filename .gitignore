@@ -1,0 +1,11 @@
+*
+!.gitignore
+!CMakeLists.txt
+!CMakePresets.json
+!*.bat
+!*.cpp
+!*.h
+!*.sln
+!*.vcxproj
+!*.filters
+!*.user
